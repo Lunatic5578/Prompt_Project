@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { User, Star, StarHalf, Search, Plus, Edit, Trash2, Users, Store, BarChart3, LogOut, UserPlus, Key, X } from 'lucide-react';
 
 // Define TypeScript interfaces for type safety
@@ -292,7 +292,7 @@ const StoreRatingApp = () => {
   );
 
   // Star rating component
-  const StarRating = ({ rating, size = 16, interactive = false, onRate = (rating: number) => {} }: { rating: number, size?: number, interactive?: boolean, onRate?: (rating: number) => void }) => {
+  const StarRating = ({ rating, size = 16, interactive = false, onRate = (_rating: number) => {} }: { rating: number, size?: number, interactive?: boolean, onRate?: (rating: number) => void }) => {
     const fullStars = Math.floor(rating);
     const hasHalfStar = rating % 1 !== 0;
 
