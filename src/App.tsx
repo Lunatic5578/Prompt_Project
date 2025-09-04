@@ -407,7 +407,8 @@ const StoreRatingApp = () => {
   // Login View
   if (view === 'login') {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-blue-100 to-purple-100 flex items-center justify-center p-4">
+      <div className="min-h-screen bg-gradient-to-br from-blue-100 to-purple-100 flex flex-col gap-2 items-center justify-center p-4">
+        <p className='text-xl font-medium text-gray-600 mb-5'>Made completely with AI Promptings and no self-written code is used!</p>
         <div className="bg-white rounded-2xl shadow-xl p-8 w-full max-w-md">
           <div className="text-center mb-8">
             <Store className="mx-auto h-12 w-12 text-blue-600 mb-4" />
